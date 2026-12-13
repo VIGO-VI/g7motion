@@ -32,6 +32,9 @@ bool Device::is_supported_pid(std::uint16_t pid) {
     case 0x105e: // Zenless Zone Zero receiver
     case 0x10ba: // Amazon edition wired
     case 0x10bb: // Amazon edition receiver
+    case 0x10c1: // Purple Trimode receiver
+    case 0x10bf: // Purple Trimode wired
+
         return true;
     default:
         return false; // includes native/GIP 0x1022
